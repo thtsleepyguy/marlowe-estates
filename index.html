@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marlowe & Co. is an interactive real estate portfolio project by Wajdan Ali. Explore the 3D woodland pavilion and residential design studies.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marlowe &amp; Co. | Interactive real estate website">
+  <meta property="og:description" content="Explore a woodland pavilion in 3D, from its exterior and floor plan to the house at dusk. A portfolio project by Wajdan Ali.">
+  <meta property="og:url" content="https://marlowe-estates.vercel.app/">
+  <meta property="og:image" content="https://marlowe-estates.vercel.app/assets/marlowe-link-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Marlowe and Co. in ivory type above a woodland pavilion at dusk">
+  <link rel="canonical" href="https://marlowe-estates.vercel.app/">
+  <meta name="theme-color" content="#eae6dc">
+  <title>Marlowe &amp; Co. | A different view of home</title>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="#top">Marlowe &amp; Co.</a>
+    <nav aria-label="Main navigation">
+      <a href="#residences">Residences</a>
+      <a href="#approach">Approach</a>
+    </nav>
+    <a href="#collection" class="nav-action">View the collection <span aria-hidden="true">↘</span></a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">A different<br>view of home.</h1>
+        <p>Distinctive homes and a closer look at the way they’re put together.</p>
+        <a class="primary" href="#residences">Explore the residences <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="stage" id="model-stage">
+        <img class="stage-fallback" src="/assets/pavilion.webp" width="768" height="512" alt="Glass and timber woodland pavilion at dusk" fetchpriority="high">
+        <div id="model" aria-hidden="true"></div>
+        <figcaption><strong>The Woodland Pavilion</strong><span id="model-caption">Architectural study</span></figcaption>
+        <div class="stage-controls" hidden>
+          <div class="view-buttons" role="group" aria-label="Model view">
+            <button type="button" data-view="exterior" aria-pressed="true">Exterior</button>
+            <button type="button" data-view="plan" aria-pressed="false">Floor plan</button>
+            <button type="button" data-view="dusk" aria-pressed="false">Dusk</button>
+          </div>
+          <div class="rotate-buttons" role="group" aria-label="Rotate model">
+            <button type="button" data-turn="-1" aria-label="Rotate left">↶</button>
+            <button type="button" data-turn="1" aria-label="Rotate right">↷</button>
+          </div>
+        </div>
+      </figure>
+    </section>
+    <section id="residences" class="residences" aria-labelledby="residence-title">
+      <div class="wrap">
+        <header class="section-header">
+          <h2 id="residence-title">Three ways to live.</h2>
+          <p>Explore three architecture studies, from a glass pavilion in the woods to a house wrapped around a courtyard.</p>
+        </header>
+        <div class="collection" id="collection">
+          <article class="property feature-property">
+            <a href="#approach" class="property-image"><img src="/assets/pavilion.webp" alt="Timber pavilion with illuminated glass walls among trees" width="768" height="512" loading="lazy"></a>
+            <div class="property-info"><h3>The Woodland Pavilion</h3><p>Timber &amp; glass · Woodland</p></div>
+          </article>
+          <article class="property">
+            <div class="property-image"><img src="/assets/fieldstone.webp" alt="Gabled fieldstone farmhouse at the edge of a meadow" width="768" height="512" loading="lazy"></div>
+            <div class="property-info"><h3>The Fieldstone House</h3><p>Fieldstone · Meadow</p></div>
+          </article>
+          <article class="property">
+            <div class="property-image"><img src="/assets/courtyard.webp" alt="White stucco house with a sheltered courtyard" width="768" height="512" loading="lazy"></div>
+            <div class="property-info"><h3>The Courtyard House</h3><p>Stucco &amp; walnut · Courtyard</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="approach" class="approach" aria-labelledby="approach-title">
+      <div class="approach-media"><img src="/assets/interior.webp" alt="Oak living room with broad windows looking into the woodland" width="768" height="512" loading="lazy"></div>
+      <div class="approach-copy">
+        <h2 id="approach-title">From the inside.</h2>
+        <p>At the Woodland Pavilion, the living room opens to the trees. Two wings frame a shared terrace, and the roof extends past the glass to bring shade indoors.</p>
+        <a class="primary" href="#model-stage">Return to the 3D house <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="wordmark" href="#top">Marlowe &amp; Co.</a>
+    <p>Real estate portfolio project by <a href="https://wajdan.is-a.dev/">Wajdan Ali</a></p>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
